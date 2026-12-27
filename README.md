@@ -2,7 +2,26 @@
 
 把一组照片装进一本可以翻开、抽拉、回卷的手帐。交付一份 HTML 文件，浏览器打开就能看，断网也能用。
 
-翻开透明封皮，点相卡看一组，拉黄色胶卷看全部。点开照片可以看完整构图，白边下方只印已知的相机品牌。滑到最后一张，再往左滑一次，胶片就收回卷筒。
+<p align="center">
+  <img src="demo/journal.gif" width="100%" alt="十秒演示，翻开手帐，向右抽出黄色胶卷，左滑浏览海边、列车、海鸥和灯塔，再收回胶卷">
+</p>
+
+**[下载海边手帐，亲手拉一卷](https://github.com/Nealsun1993/photo-journal-skill/raw/refs/heads/main/demo/seaside.html)** · 单个 HTML，约 3.9 MB。保存后用浏览器打开，无需安装。
+
+翻开封皮，点相卡看一组，向右拖动 **PULL** 看全卷。向左滑动切换照片，点照片看大图。最后一张再左滑一次，胶片就收回卷筒。
+
+<details>
+<summary>查看四张高清细节图</summary>
+
+| 手写封面与取景窗 | 翻开后的分类相卡 |
+|:---:|:---:|
+| ![手写署名与透明封套](demo/cover.jpg) | ![展开的手帐、黄色胶卷和四张相卡](demo/spread.jpg) |
+| **抽拉胶卷** | **白边大图** |
+| ![抽出胶卷查看全卷](demo/film.jpg) | ![点开海鸥照片查看完整构图](demo/print.jpg) |
+
+</details>
+
+示例中的海边图像由 AI 生成，Mori 为虚构署名。示例未标注相机品牌，导入有品牌信息的原片后，品牌会印在大图的白边上。
 
 ## 用照片开始
 
@@ -50,4 +69,4 @@ python3 "$J" verify ../journal-local ../journal-v1.html
 
 只把选定的 HTML 分享给观众。它内嵌可提取的照片副本和页面上展示的资料。生成时移除照片 EXIF，默认不输出联系方式。照片画面里的水印和人脸仍然可见，请自行确认展示授权。
 
-原片、缩略图、`media/`、项目清单和备份留在本地，均无需上传。仓库只提供空白模板、引导流程、生成工具与测试。手写字体 Caveat 的授权见 [OFL.txt](photo-journal/assets/OFL.txt)。
+原片、缩略图、`media/`、项目清单和备份留在本地，均无需上传。演示画面与离线示例放在 [demo/](demo/)，安装时只需复制空白的 [photo-journal/](photo-journal/) 目录。手写字体 Caveat 的授权见 [OFL.txt](photo-journal/assets/OFL.txt)。
