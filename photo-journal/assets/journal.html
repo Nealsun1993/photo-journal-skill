@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; font-src data:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Photo Journal</title>
+<!-- @@LICENSE@@ -->
+<style>@@STYLE@@</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="camera" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M4 6h3l2-3h6l2 3h3q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V8q0-2 2-2M12 8a5 5 0 1 0 .01 0M12 10a3 3 0 1 0 .01 0M18 8h2v1h-2Z"/></symbol></svg>
+<main id="stage">
+  <button id="cover" aria-label="打开摄影手帐" aria-expanded="false">@@COVER@@</button>
+  <svg id="loop" viewBox="0 0 68 70" aria-hidden="true"><path d="M65 32C2-30-23 112 32 63Q44 50 65 32Z" fill="none" stroke="#9c290a" stroke-width="4"/><path d="M65 31C2-31-23 111 32 62Q44 49 65 31" fill="none" stroke="#ff632c" stroke-width="2"/></svg>
+  <section id="cards" aria-label="分类相卡" inert></section>
+  <button class="canister" id="pull" aria-label="向右拉开或点击查看全部作品" disabled>@@CAN@@</button>
+  <nav id="pages" hidden aria-label="分类页"><button id="older" aria-label="上一页">←</button><span id="page"></span><button id="newer" aria-label="下一页">→</button></nav>
+</main>
+<section id="roll" aria-label="胶卷" hidden>
+  <div id="gate"><div id="strip"></div></div>
+  <button class="canister" id="rewind" aria-label="收回胶卷">@@CAN@@</button>
+  <footer id="transport">
+    <button class="prev" aria-label="前一张">←</button><span id="status" aria-live="polite"></span><button class="next" aria-label="后一张">→</button>
+  </footer>
+  <button class="exit" aria-label="收回胶卷并返回手帐">×</button>
+</section>
+<section id="viewer" role="dialog" aria-label="相片" aria-modal="true" hidden>
+  <figure><img alt="" draggable="false"><figcaption><svg width="18" height="18"><use href="#camera"/></svg><span id="brand"></span></figcaption></figure>
+  <button class="prev" aria-label="前一张">←</button><button class="next" aria-label="后一张">→</button>
+  <button class="exit" aria-label="返回胶卷">×</button>
+</section>
+<noscript>请用支持 JavaScript 的浏览器打开摄影手帐。</noscript>
+<script type="application/json" id="collection">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

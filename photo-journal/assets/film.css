@@ -1,0 +1,59 @@
+/* 164 × 168 artboard. Leave the drop shadow, hit area and transform to the parent. */
+:where(.canister .leader),.fc-roll,.fc-roll > span {
+  display:block;position:absolute;pointer-events:none;box-sizing:border-box;
+}
+:where(.canister .leader) {
+  top:31px;left:92px;width:72px;height:126px;
+  background:linear-gradient(107deg,transparent 44%,#fad5a91f 69%,transparent 90%),
+    linear-gradient(90deg,#140d0a,#311d13 24%,#40271d 60%,#28160f 98%,#19120d);
+  clip-path:path(evenodd, "M0 0H64Q72 0 72 8V73Q72 81 64 81H46Q34 81 34 95V114Q34 126 23 126H0ZM11 4h8v7h-8Z M26 4h8v7h-8Z M41 4h8v7h-8Z M56 4h8v7h-8Z M11 114h8v7h-8Z M26 114h5v6h-5Z");
+}
+.fc-roll {top:0;left:0;width:98px;height:168px;isolation:isolate}
+.fc-roll svg,:where(.canister .leader) svg {
+  display:block;position:absolute;inset:0;width:100%;height:100%;
+  font-family:"Helvetica Neue",Arial,sans-serif;letter-spacing:normal;
+  stroke:none;overflow:visible;
+}
+.fc-slot {
+  top:26px;left:90px;width:8px;height:133px;border-radius:2px;
+  background:linear-gradient(90deg,#080605 45%,#403933 75%,#140f0d 85%,#231e18);
+  box-shadow:2px 0 3px #130a0555;
+}
+.fc-barrel {
+  top:20px;left:2px;width:94px;height:144px;overflow:hidden;
+  border-radius:48% / 4%;
+  background:#ffc208;
+  box-shadow:inset 0 2px 5px #35140088;
+}
+.fc-barrel::after {
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(180deg,#130800 0%,#2b120135 6%,transparent 10%,transparent 89%,#29100021 96%,#0c0704b0),
+    linear-gradient(90deg,#32130092,#411b0055 3%,#7025001c 9%,transparent 21%,
+    #fff2cc30 25%,#fff9e99c 27%,#ffffed40 30%,#fffacd10 33%,transparent 47%,
+    #bf560015 68%,#56190038 80%,#35120674 91%,#351905ad 97%,#f0a80b64 99%,#391409ab);
+}
+.fc-lip,.fc-axle {
+  background:
+    linear-gradient(#090809 0%,transparent 32%,transparent 69%,#020204c9 97%),
+    linear-gradient(90deg,#101012,#413e40 4%,#161417 11%,#25252b 19%,#96969e 25%,#414148 31%,#19181d 37%,#0b090b 60%,#09080a 81%,#414043 96%,#0d0c0d);
+  box-shadow:inset 0 -1px 1.3px #030203, inset .8px 0 .5px #655e5a;
+}
+.fc-lip {left:0;width:98px;height:15px;border-radius:50% / 36%}
+.fc-top {top:16px}
+.fc-top::before,.fc-axle::before,.fc-bottom::before {
+  content:"";display:block;position:absolute;inset:0;border-radius:50%;
+}
+.fc-top::before {
+  bottom:5px;
+  background:radial-gradient(ellipse 48% 50% at 50% 50%,#050406 46%,transparent 53%,#080609 84%,#8a8886 90%,#141416 95%),
+    linear-gradient(85deg,#09090b,#5a5a65 17%,#dddde5 24%,#111 34%,#08070a 74%,#aaa9a8 86%,#050409 95%);
+  box-shadow:0 .7px .6px #8a898b, inset 0 .6px .8px #100d0c;
+}
+.fc-axle {left:27px;top:0;width:44px;height:23px;border-radius:50% / 13%;box-shadow:0 1px 2px #020102b5}
+.fc-axle::before {
+  height:6px;background:#0a090a;
+  box-shadow:inset 0 .7px .4px #4d4a4e,inset 0 -1px .7px #3f4046,0 .6px .5px #151314;
+}
+.fc-bottom {bottom:0;height:13px;clip-path:polygon(0 0,8% 10%,21% 20%,37% 27%,50% 29%,63% 27%,79% 20%,92% 10%,100% 0,100% 100%,0 100%)}
+.fc-bottom::before {inset:-6px 0 8px;box-shadow:0 .7px .6px #e8e4da90,0 2px 1px #0009}
